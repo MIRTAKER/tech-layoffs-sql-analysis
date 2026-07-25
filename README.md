@@ -24,7 +24,7 @@ Raw data was loaded into MySQL and cleaned using SQL — no manual spreadsheet e
 
 **A real debugging story worth mentioning:** the initial CSV import silently dropped ~75% of the dataset (564 rows instead of ~2,360) due to a non-ASCII character (an accented city name) that MySQL Workbench's import wizard couldn't parse, causing it to fail silently rather than error out. Traced this down using command-line row counts, encoding checks (`file`, `grep`), and fixed it by converting the file with `iconv` before re-importing. This is a good example of validating a dataset's completeness rather than trusting an import at face value.
 
-Full SQL script: [`Data_cleaning_layoff_byvraj.sql`](./Data_cleaning_layoff_byvraj.sql)
+Full SQL script: [`Data cleaning layoff byvraj.sql`](./Data%20cleaning%20layoff%20byvraj.sql)
 
 #Part 2: Exploratory Data Analysis
 
@@ -50,9 +50,9 @@ Several companies raised significant capital and still shut down entirely (100% 
 **3. Layoffs accelerated sharply in late 2022 / early 2023**
 The cumulative layoff total stayed relatively flat through 2021, then climbed sharply starting around November 2022 — the final few months of the dataset account for a disproportionate share of total layoffs.
 
-![Cumulative Tech Layoffs, 2020-2023](./Cumulative_tech_layoffs_2020_-_2023.png)
-![Which Industries Were Hit Hardest, 2020-2023](./Which_industries_were_hit_hardest_2020_-_2023.png)
-![Millions Raised, Still Shut Down](./Millions_raised_still_shut_down.png)
+![Cumulative Tech Layoffs, 2020-2023](./Cumulative%20tech%20layoffs%202020%20-%202023.png)
+![Which Industries Were Hit Hardest, 2020-2023](./Which%20industries%20were%20hit%20hardest%202020%20-%202023.png)
+![Millions Raised, Still Shut Down](./Millions%20raised%20still%20shut%20down.png)
 
 #Why This Still Matters
 
